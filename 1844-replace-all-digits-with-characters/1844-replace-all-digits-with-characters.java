@@ -5,6 +5,6 @@ class Solution {
             int x = arr[i - 1];
             arr[i] =(char) (x + (arr[i] - '0'));
         }
-        return s = new String(arr);
+        return new String(arr);
     }
 }
